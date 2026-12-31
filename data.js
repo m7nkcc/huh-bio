@@ -1,39 +1,13 @@
-// HUH Vibrant Pixel Data Store, Default Profiles & Catalogs
+// HUH v3 Data Store — Character Configs, CRT Screen Presets, Uploaded CD Audio & Showcase Profiles
+import { DEFAULT_AVATAR_CONFIG } from './avatar-engine.js';
 
-export const AVATAR_CATALOG = [
-  { id: 'anime', label: 'Twilight', src: './assets/avatar-anime.jpg' },
-  { id: 'cybercat', label: 'Neon Cat', src: './assets/avatar-cybercat.jpg' },
-  { id: 'stamp', label: 'Sparkle GIF', src: './assets/avatar-stamp.gif' },
-  { id: 'hoodie', label: 'Lo-Fi Boy', src: './assets/avatar-hoodie.jpg' },
-  { id: 'ghost', label: 'Sleepy Ghost', src: './assets/avatar-ghost.jpg' },
-  { id: 'cat', label: 'Mono Cat', src: './assets/avatar-cat.jpg' },
-];
-
-export const BG_CATALOG = [
-  { id: 'pure', label: 'Pure Black', src: '' },
-  { id: 'sky', label: 'Pixel Sunset', src: './assets/hero-sky.jpg' },
-  { id: 'neon', label: 'Neon City', src: './assets/bg-neon-city.jpg' },
-  { id: 'sakura', label: 'Sakura Night', src: './assets/bg-sakura.jpg' },
-  { id: 'rooftop', label: 'Moon Rooftop', src: './assets/bg-rooftop.jpg' },
-  { id: 'train', label: 'Night Train', src: './assets/bg-train.jpg' },
-];
-
-export const ACCENT_COLORS = [
-  { id: 'white', label: 'White Glow', value: '#ffffff' },
-  { id: 'purple', label: 'Violet', value: '#a259ff' },
-  { id: 'pink', label: 'Neon Pink', value: '#ff4d8d' },
-  { id: 'cyan', label: 'Sky Cyan', value: '#38c7ff' },
-  { id: 'gold', label: 'Pixel Gold', value: '#ffd24c' },
-  { id: 'mint', label: 'Mint', value: '#3dffb2' },
-];
-
-export const BADGE_CATALOG = [
-  { id: 'verified', label: 'Verified', icon: 'check' },
-  { id: 'og', label: 'OG', icon: 'crown' },
-  { id: 'dev', label: 'Dev', icon: 'code' },
-  { id: 'music', label: 'Music', icon: 'music' },
-  { id: 'gamer', label: 'Gamer', icon: 'gamepad' },
-  { id: 'supporter', label: 'VIP', icon: 'heart' },
+export const CRT_COLORS = [
+  { id: 'amber', name: 'Nokia Amber', hex: '#ffaa14', bg: 'radial-gradient(circle at 50% 45%, #ffcc33 0%, #ff9900 72%, #d96b00 100%)', ink: '#161108' },
+  { id: 'green', name: 'GameBoy Lime', hex: '#88d640', bg: 'radial-gradient(circle at 50% 45%, #b5f065 0%, #74bd33 75%, #467a19 100%)', ink: '#0f1c08' },
+  { id: 'cyan', name: 'Cyber Cyan', hex: '#28d7ff', bg: 'radial-gradient(circle at 50% 45%, #6ee7ff 0%, #10b6e8 75%, #076c94 100%)', ink: '#05151f' },
+  { id: 'pink', name: 'Y2K Pink', hex: '#ff5ea8', bg: 'radial-gradient(circle at 50% 45%, #ff94c7 0%, #f0388b 75%, #9e1455 100%)', ink: '#1f0613' },
+  { id: 'violet', name: 'Night Violet', hex: '#a86bff', bg: 'radial-gradient(circle at 50% 45%, #c79cff 0%, #8238f0 75%, #471499 100%)', ink: '#120624' },
+  { id: 'silver', name: 'Classic Mono', hex: '#e2e8f0', bg: 'radial-gradient(circle at 50% 45%, #f1f5f9 0%, #cbd5e1 75%, #94a3b8 100%)', ink: '#0f172a' },
 ];
 
 export const SOCIAL_PLATFORMS = [
@@ -48,143 +22,143 @@ export const SOCIAL_PLATFORMS = [
 ];
 
 export const DEFAULT_PROFILE = {
-  username: 'm7nk',
-  displayName: 'm7nk',
-  bio: 'XxX',
-  avatar: './assets/avatar-anime.jpg',
-  avatarShape: 'circle', // circle | square
-  badges: [],
-  views: 61,
-  accent: '#ffffff',
-  background: '', // pure dark guns.lol default, or any pixel scene
-  bgBlur: 2,
-  bgDim: 48,
-  cardOpacity: 0, // 0 = clean floating guns.lol look!
-  effect: 'stars', // none | stars | snow | rain
+  username: 'morish',
+  displayName: 'Morish',
+  bio: 'streetwear pixel world // late night beats & 2026 drops',
+  views: 1420,
+  crtTheme: 'amber', // amber | green | cyan | pink | violet | silver
+  crtAvatarMode: 'amber', // amber (photo-1 monochrome CRT) | color (full color pixel)
   enterScreen: true,
   enterText: 'click to enter...',
-  showViews: true,
   autoplayAudio: true,
   trackId: 'midnight-rooftop',
   customAudioUrl: '',
-  audioVolume: 35,
+  customTrackTitle: '',
+  audioVolume: 40,
+  avatarConfig: {
+    ...DEFAULT_AVATAR_CONFIG,
+    skin: 2,
+    hair: 0, // Curly Afro (like Morish photo-1!)
+    hairColor: 0,
+    face: 1, // Stache + Goatee (like Morish photo-1!)
+    eyes: 1,
+    top: 0, // Graphic Flame Crew (like photo-4!)
+    pants: 0, // Flame Baggy Jeans Ice
+    shoes: 0, // Adidas Superstar Blk/Wht
+    chain: 1, // Gold Rosary
+    watch: 1, // Gold Watch
+  },
   connections: {
     discord: {
       connected: true,
       handle: 'Oi_f',
       tag: '🦋 Vibe',
-      status: 'offline', // online | idle | dnd | offline
-      activity: 'last seen 9 minutes ago',
-      banner: './assets/bg-neon-city.jpg',
+      status: 'online',
+      activity: 'listening to HUH CD // 02:14',
       showWidget: true,
     },
-    google: { connected: true, email: 'm7nk@gmail.com' },
+    google: { connected: true, email: 'morish@gmail.com' },
     email: { connected: false, address: '' },
   },
   socials: [
     { platform: 'spotify', url: 'https://open.spotify.com', enabled: true },
     { platform: 'discord', url: 'https://discord.gg/huh', enabled: true },
     { platform: 'instagram', url: 'https://instagram.com', enabled: true },
-    { platform: 'github', url: 'https://github.com/m7nkcc', enabled: false },
-    { platform: 'twitter', url: 'https://x.com', enabled: false },
-    { platform: 'youtube', url: 'https://youtube.com', enabled: false },
+    { platform: 'tiktok', url: 'https://tiktok.com', enabled: true },
   ],
-  links: [],
+  links: [
+    { id: 'l1', title: 'WayHard Archive', url: 'https://m7nkcc.github.io/huh-bio/', icon: 'sparkle', enabled: true },
+    { id: 'l2', title: 'Midnight Playlist', url: 'https://open.spotify.com', icon: 'music', enabled: true },
+    { id: 'l3', title: 'Discord Server', url: 'https://discord.gg/huh', icon: 'discord', enabled: true },
+  ],
 };
 
 export const SHOWCASE_PROFILES = {
-  m7nk: DEFAULT_PROFILE,
+  morish: DEFAULT_PROFILE,
+  bohemian: {
+    ...DEFAULT_PROFILE,
+    username: 'bohemian',
+    displayName: 'BOHEMIAN',
+    bio: 'streetwear curator · flame denim & 90s retro',
+    views: 4814,
+    crtTheme: 'silver',
+    crtAvatarMode: 'color',
+    trackId: 'one-bit-dream',
+    avatarConfig: {
+      ...DEFAULT_AVATAR_CONFIG,
+      skin: 4,
+      hair: 1, // Short Dreads (photo-4!)
+      hairColor: 0,
+      face: 0,
+      eyes: 2,
+      top: 0, // Graphic Crew (photo-4!)
+      pants: 0, // Flame Baggy Jeans (photo-4!)
+      shoes: 0, // Superstar (photo-4!)
+      chain: 1,
+      watch: 1,
+    },
+    connections: {
+      ...DEFAULT_PROFILE.connections,
+      discord: { connected: true, handle: 'bohemian.jta', tag: '🔥 FIT', status: 'online', activity: 'Styling Streetwear', showWidget: true },
+    },
+  },
   mira: {
     ...DEFAULT_PROFILE,
     username: 'mira',
-    displayName: 'mira',
-    bio: 'pixel dreams & sakura nights',
-    avatar: './assets/avatar-stamp.gif',
-    badges: ['verified', 'supporter'],
-    views: 2194,
-    accent: '#ff4d8d',
-    background: './assets/bg-sakura.jpg',
-    bgBlur: 1,
-    bgDim: 42,
-    cardOpacity: 24,
-    effect: 'snow',
+    displayName: 'MIRA',
+    bio: 'y2k pixel girl // pink chrome & night beats',
+    views: 8920,
+    crtTheme: 'pink',
+    crtAvatarMode: 'color',
     trackId: 'rain-on-crt',
+    avatarConfig: {
+      ...DEFAULT_AVATAR_CONFIG,
+      skin: 1,
+      hair: 13, // Twin Buns (G)
+      hairColor: 6, // Neon Pink
+      face: 3, // Blush + Freckles
+      eyes: 8, // Cat Eye (G)
+      top: 46, // Diesel Oval-D Crop Pink
+      pants: 25, // Plaid Skater Skirt Pink (G)
+      shoes: 29, // Y2K Platform Boots (G)
+      chain: 4, // Pearl Necklace
+      eyewear: 4, // Pink Cyber Shades
+      watch: 4,
+    },
     connections: {
       ...DEFAULT_PROFILE.connections,
-      discord: {
-        connected: true,
-        handle: 'mira.px',
-        tag: '✨ Art',
-        status: 'online',
-        activity: 'Drawing in Aseprite',
-        banner: './assets/bg-sakura.jpg',
-        showWidget: true,
-      },
+      discord: { connected: true, handle: 'mira.y2k', tag: '✨ Y2K', status: 'online', activity: 'Playing 1-Bit Dream', showWidget: true },
     },
-    socials: [
-      { platform: 'instagram', url: 'https://instagram.com', enabled: true },
-      { platform: 'discord', url: 'https://discord.gg/huh', enabled: true },
-      { platform: 'spotify', url: 'https://open.spotify.com', enabled: true },
-      { platform: 'twitter', url: 'https://x.com', enabled: true },
-    ],
-    links: [
-      { id: 'm1', title: 'My Portfolio', subtitle: 'Pixel art & UI work', url: 'https://m7nkcc.github.io/huh-bio/', icon: 'sparkle', enabled: true },
-    ],
-  },
-  zero: {
-    ...DEFAULT_PROFILE,
-    username: 'zero',
-    displayName: 'zero',
-    bio: 'huh on top // late night beats',
-    avatar: './assets/avatar-cybercat.jpg',
-    badges: ['og', 'music', 'gamer'],
-    views: 4814,
-    accent: '#38c7ff',
-    background: './assets/bg-neon-city.jpg',
-    bgBlur: 1,
-    bgDim: 45,
-    cardOpacity: 28,
-    effect: 'rain',
-    trackId: 'one-bit-dream',
-    connections: {
-      ...DEFAULT_PROFILE.connections,
-      discord: {
-        connected: true,
-        handle: 'zero_00',
-        tag: '⚡ Dev',
-        status: 'dnd',
-        activity: 'Listening to 1-Bit Dream',
-        banner: './assets/hero-sky.jpg',
-        showWidget: true,
-      },
-    },
-    socials: [
-      { platform: 'discord', url: 'https://discord.gg/huh', enabled: true },
-      { platform: 'github', url: 'https://github.com', enabled: true },
-      { platform: 'spotify', url: 'https://open.spotify.com', enabled: true },
-      { platform: 'steam', url: 'https://store.steampowered.com', enabled: true },
-    ],
-    links: [
-      { id: 'z1', title: 'Discord Server', subtitle: 'Join the community', url: 'https://discord.gg/huh', icon: 'discord', enabled: true },
-    ],
   },
 };
 
-const STORAGE_KEY = 'huh_profile_v2';
-const AUTH_KEY = 'huh_auth_v2';
+const STORAGE_KEY = 'huh_profile_v3';
+const AUTH_KEY = 'huh_auth_v3';
 
 export function loadUserProfile() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return structuredClone(DEFAULT_PROFILE);
-    return { ...structuredClone(DEFAULT_PROFILE), ...JSON.parse(raw) };
+    const parsed = JSON.parse(raw);
+    return {
+      ...structuredClone(DEFAULT_PROFILE),
+      ...parsed,
+      avatarConfig: { ...DEFAULT_AVATAR_CONFIG, ...(parsed.avatarConfig || {}) },
+    };
   } catch {
     return structuredClone(DEFAULT_PROFILE);
   }
 }
 
 export function saveUserProfile(profile) {
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(profile)); } catch {}
+  try {
+    // Avoid exceeding localStorage quota if a huge audio dataURL is stored; keep session audio in memory
+    const copy = structuredClone(profile);
+    if (copy.customAudioUrl && copy.customAudioUrl.startsWith('data:audio') && copy.customAudioUrl.length > 2_000_000) {
+      copy.customAudioUrl = '';
+    }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(copy));
+  } catch {}
 }
 
 export function loadAuthState() {
