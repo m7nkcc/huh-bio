@@ -1,0 +1,57 @@
+// Crisp 1-bit pixel SVG icon library (16x16 grid, shape-rendering="crispEdges")
+export const PIXEL_ICONS = {
+  // UI & Navigation
+  eye: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M5 4h6v1H5zM3 5h2v1H3zm8 0h2v1h-2zM2 6h1v1H2zm11 0h1v1h-1zM1 7h1v2H1zm13 0h1v2h-1zM2 9h1v1H2zm11 0h1v1h-1zM3 10h2v1H3zm8 0h2v1h-2zM5 11h6v1H5zM7 6h2v4H7zM6 7h4v2H6z"/></svg>`,
+  skull: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M4 2h8v1H4zM3 3h1v1H3zm9 0h1v1h-1zM2 4h1v6H2zm11 0h1v6h-1zM5 6h2v2H5zm4 0h2v2H9zM3 10h1v2H3zm9 0h1v2h-1zM4 12h2v2H4zm3 0h2v2H7zm3 0h2v2h-2z"/></svg>`,
+  mail: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 3h12v1H2zM2 4h1v8H2zm11 0h1v8h-1zM2 12h12v1H2zM4 5h1v1H4zm7 0h1v1h-1zM5 6h1v1H5zm5 0h1v1h-1zM6 7h1v1H6zm3 0h1v1H9zM7 8h2v1H7z"/></svg>`,
+  bolt: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M8 1h2v2H8zM7 3h2v2H7zM6 5h2v2H6zM4 7h8v2H4zM8 9h2v2H8zM7 11h2v2H7zM6 13h2v2H6z"/></svg>`,
+  user: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M6 2h4v1H6zM5 3h1v4H5zm5 0h1v4h-1zM6 7h4v1H6zM4 10h8v1H4zM3 11h1v3H3zm9 0h1v3h-1z"/></svg>`,
+  check: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M12 4h2v2h-2zM10 6h2v2h-2zM8 8h2v2H8zM6 10h2v2H6zM4 8h2v2H4zM2 6h2v2H2z"/></svg>`,
+  sparkle: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M7 1h2v4H7zM7 11h2v4H7zM1 7h4v2H1zM11 7h4v2h-4zM5 5h2v2H5zM9 5h2v2H9zM5 9h2v2H5zM9 9h2v2H9zM7 7h2v2H7z"/></svg>`,
+  music: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M6 2h8v2H6zM6 4h2v7H6zM12 4h2v6h-2zM3 10h4v3H3zM9 9h4v3H9z"/></svg>`,
+  link: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M6 3h4v2H6zM4 5h2v2H4zM10 5h2v2h-2zM6 7h4v2H6zM4 9h2v2H4zM10 9h2v2h-2zM6 11h4v2H6z"/></svg>`,
+  sliders: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 3h12v2H2zM5 2h2v4H5zM2 7h12v2H2zM9 6h2v4H9zM2 11h12v2H2zM6 10h2v4H6z"/></svg>`,
+  grid: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 2h5v5H2zM9 2h5v5H9zM2 9h5v5H2zM9 9h5v5H9z"/></svg>`,
+  layers: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M3 2h10v2H3zM2 4h1v6H2zm11 0h1v6h-1zM3 10h10v2H3zM5 13h8v1H5z"/></svg>`,
+  plug: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M5 1h2v4H5zM9 1h2v4H9zM3 5h10v4H3zM5 9h6v2H5zM7 11h2v4H7z"/></svg>`,
+  pin: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M5 2h6v1H5zM4 3h1v5H4zm7 0h1v5h-1zM7 4h2v2H7zM5 8h1v2H5zm5 0h1v2h-1zM6 10h1v2H6zm3 0h1v2H9zM7 12h2v2H7z"/></svg>`,
+  play: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M4 2h2v12H4zM6 4h2v8H6zM8 5h2v6H8zM10 6h2v4h-2zM12 7h2v2h-2z"/></svg>`,
+  pause: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg>`,
+  volume: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 6h3v4H2zM5 4h2v8H5zM7 2h2v12H7zM11 5h1v6h-1zM13 3h1v10h-1z"/></svg>`,
+  mute: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 6h3v4H2zM5 4h2v8H5zM7 2h2v12H7zM11 6h1v1h-1zm2 0h1v1h-1zm-1 1h1v2h-1zm-1 2h1v1h-1zm2 0h1v1h-1z"/></svg>`,
+  external: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M9 2h5v5h-2V5h-1V4H9zM7 7h2v2H7zM9 5h2v2H9zM3 4h4v2H5v6h6v-2h2v4H3z"/></svg>`,
+  copy: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 2h8v2H4v6H2zM6 6h8v8H6zm2 2v4h4V8z"/></svg>`,
+  plus: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M7 2h2v12H7zM2 7h12v2H2z"/></svg>`,
+  trash: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M5 2h6v1H5zM2 4h12v2H2zM4 6h8v8H4zm2 2v4h1V8zm3 0v4h1V8z"/></svg>`,
+  arrowUp: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M7 3h2v2H7zM5 5h6v2H5zM3 7h10v2H3zM7 9h2v4H7z"/></svg>`,
+  arrowDown: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M7 3h2v4H7zM3 7h10v2H3zM5 9h6v2H5zM7 11h2v2H7z"/></svg>`,
+  sun: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M7 1h2v2H7zM7 13h2v2H7zM1 7h2v2H1zM13 7h2v2h-2zM3 3h2v2H3zM11 3h2v2h-2zM3 11h2v2H3zM11 11h2v2h-2zM6 5h4v6H6zM5 6h6v4H5z"/></svg>`,
+  moon: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M6 2h4v1H6zM4 3h3v2H4zM3 5h2v6H3zM4 11h3v2H4zM6 13h6v1H6zM10 11h3v2h-3zM12 9h2v2h-2z"/></svg>`,
+  qr: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 2h5v5H2zm1 1v3h3V3zm1 1h1v1H4zM9 2h5v5H9zm1 1v3h3V3zm1 1h1v1h-1zM2 9h5v5H2zm1 1v3h3v-3zm1 1h1v1H4zM9 9h2v2H9zm3 0h2v2h-2zm-3 3h2v2H9zm2-1h2v2h-2zm2 2h1v1h-1z"/></svg>`,
+  monitor: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M1 2h14v9H1zm2 2v5h10V4zM6 11h4v2H6zM4 13h8v1H4z"/></svg>`,
+  phone: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M4 1h8v14H4zm2 2v9h4V3zm1 10h2v1H7z"/></svg>`,
+  crown: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 4h2v2H2zM7 2h2v4H7zM12 4h2v2h-2zM2 6h12v5H2zM3 12h10v2H3z"/></svg>`,
+  code: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M5 4h2v2H5zM3 6h2v4H3zM5 10h2v2H5zM9 4h2v2H9zM11 6h2v4h-2zM9 10h2v2H9z"/></svg>`,
+  star: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M7 1h2v4H7zM2 5h12v2H2zM4 7h8v3H4zM3 10h4v4H3zM9 10h4v4H9z"/></svg>`,
+  shield: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M3 2h10v6H3zM4 8h8v2H4zM5 10h6v2H5zM7 12h2v2H7z"/></svg>`,
+  heart: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M3 3h4v2H3zM9 3h4v2H9zM2 5h12v3H2zM3 8h10v2H3zM5 10h6v2H5zM7 12h2v2H7z"/></svg>`,
+  gamepad: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M3 4h10v2H3zM1 6h14v5H1zm3 1v1H3v1h1v1h1V9h1V8H5V7zm6 0v1h1V7zm2 2v1h1V9zM2 11h3v2H2zM11 11h3v2h-3z"/></svg>`,
+  // Social Brand Pixel Icons
+  discord: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M4 3h8v1H4zM2 4h12v8H2zm3 3v2h2V7zm4 0v2h2V7zM3 12h3v1H3zm7 0h3v1h-3z"/></svg>`,
+  google: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M5 2h6v2H5zM3 4h2v2H3zM2 6h2v4H2zM3 10h2v2H3zM5 12h6v2H5zM11 10h2v2h-2zM8 7h6v3h-2V9H8z"/></svg>`,
+  github: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M5 2h6v1H5zM3 3h2v2H3zm8 0h2v2h-2zM2 5h12v5H2zm3 1v2h2V6zm4 0v2h2V6zM4 10h8v2H4zM6 12h4v2H6z"/></svg>`,
+  twitter: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 2h3v2H2zM4 4h3v2H4zM6 6h4v4H6zM9 10h3v2H9zM11 12h3v2h-3zM11 2h3v2h-3zM9 4h3v2H9zM4 10h3v2H4zM2 12h3v2H2z"/></svg>`,
+  instagram: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M3 2h10v2H3zM2 3h2v10H2zm10 0h2v10h-2zM3 12h10v2H3zM6 6h4v4H6zm1 1v2h2V7zM10 5h1v1h-1z"/></svg>`,
+  youtube: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 3h12v10H2zm4 2v6h2v-1h2V9h1V7h-1V6H8V5z"/></svg>`,
+  tiktok: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M9 2h2v8H9zM11 4h3v2h-3zM5 8h4v2H5zM4 10h2v3H4zM6 12h4v2H6z"/></svg>`,
+  spotify: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M4 2h8v1H4zM2 4h12v8H2zm2 1v1h8V5zm1 2v1h6V7zm1 2v1h4V9zM4 13h8v1H4z"/></svg>`,
+  twitch: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M2 2h12v9H2zm2 2v5h8V4zm2 1h1v3H6zm3 0h1v3H9zM4 11h3v3H4zm3 1h2v1H7z"/></svg>`,
+  steam: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M7 2h5v5H7zm2 2h1v1H9zM5 7h4v3H5zM2 9h4v4H2zm1 1v2h2v-2z"/></svg>`,
+  telegram: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M12 2h2v12h-2zM9 4h3v8H9zM6 6h3v5H6zM2 7h4v2H2zM6 11h2v3H6z"/></svg>`,
+  globe: `<svg viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges"><path d="M5 2h6v1H5zM3 3h2v2H3zm8 0h2v2h-2zM2 5h12v6H2zm2 2v2h8V7zM3 11h2v2H3zm8 0h2v2h-2zM5 13h6v1H5zM7 3h2v10H7z"/></svg>`,
+};
+
+export function icon(name, cls = 'px-icon') {
+  const svg = PIXEL_ICONS[name] || PIXEL_ICONS.link;
+  return `<span class="${cls}" aria-hidden="true">${svg}</span>`;
+}

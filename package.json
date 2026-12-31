@@ -1,0 +1,12 @@
+{
+  "name": "huh-bio",
+  "version": "1.0.0",
+  "description": "HUH — Monochrome Pixel Link-in-Bio Platform",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
